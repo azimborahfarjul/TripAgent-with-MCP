@@ -1,0 +1,12 @@
+# Secrets
+.env
+
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Unused / local test files
+mcp_client_test.py
+test.py
